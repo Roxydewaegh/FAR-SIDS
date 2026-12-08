@@ -18,8 +18,8 @@ FARSIDS.PORTS = {
       s: "Milestone M.5.1: the data review is complete. The systematic review's search across the four databases is done, and the quantitative series that will feed the models, World Bank and OECD data for Jamaica, Tonga, and Comoros reaching back to 1980, are assembled and quality checked. From here the review knows which variables earlier studies used, and the models know which data they can use." },
     { m: true, t: "M.1.1", d: "November 2026",
       s: "Month six of the fellowship. The Career Development Plan, signed again by Professor Moncada, and the Data Management Plan were submitted on the EU Funding and Tenders Portal on 11 November 2026, a month ahead of the 14 December due date, and this digital platform has been live since June. Each plan is updated as the project changes." },
-    { l: "Conference #1|(DevNet)", t: "The first paper is presented in Wellington", d: "2 to 4 December 2026",
-      s: "The systematic review is presented at DevNet 2026, the development studies conference hosted by Te Herenga Waka Victoria University of Wellington in New Zealand, delivered in person." }
+    { l: "Conference #1|(DevNet)", t: "The first paper was presented in Wellington", d: "4 December 2026",
+      s: "The systematic review was presented in person on 4 December at DevNet 2026, the development studies conference hosted by Te Herenga Waka Victoria University of Wellington in New Zealand." }
   ],
   "2027": [
     { l: "Approvals", t: "Approvals and translations", d: "early 2027",

@@ -180,19 +180,19 @@ FARSIDS.TEACHING = [
     title: "Working with Claude: a project folder, clear prompts and a website of your own",
     kind: "Workshop",
     file: "ai/",
-    status: "scheduled",
+    status: "given",
     dlv: "",
     blurb: "A practical morning for colleagues who are new to AI: setting up a project folder with instruction files, writing clear prompts, completing procurement and travel forms with Claude, adding skills and publishing a free website on GitHub.",
     svg: ""
   },
   {
     sort: "2026-12-02",
-    when: "2 to 4 December 2026",
+    when: "4 December 2026",
     where: "DevNet 2026, Te Herenga Waka Victoria University of Wellington",
     title: "Aid, remittances and the renegotiation of responsibility in Small Island Developing States",
     kind: "Conference",
     file: "devnet-2026-presentation-3-december-2026.html",
-    status: "scheduled",
+    status: "given",
     dlv: "D.6.5",
     blurb: "The first paper, the systematic review, presented in person at the development studies conference.",
     svg: ""

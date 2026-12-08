@@ -191,7 +191,7 @@ FARSIDS.TEACHING = [
     where: "DevNet 2026, Te Herenga Waka Victoria University of Wellington",
     title: "Aid, remittances and the renegotiation of responsibility in Small Island Developing States",
     kind: "Conference",
-    file: "devnet-2026-presentation-3-december-2026.html",
+    file: "devnet-2026-presentation-4-december-2026.html",
     status: "given",
     dlv: "D.6.5",
     blurb: "The first paper, the systematic review, presented in person at the development studies conference.",

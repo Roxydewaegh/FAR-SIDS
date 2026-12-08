@@ -100,7 +100,7 @@ FARSIDS.TL = {
       desc:'The career development plan and the data management plan, the two month six deliverables, were submitted on the EU Funding and Tenders Portal on 11 November, a month ahead of the 14 December due date. With the website, live since June, they complete milestone M.1.1 (D.1.1, D.1.2).'},
     {track:'transfer', title:'DevNet 2026, Wellington', start:'2026-12-02', end:'2026-12-04',
       desc:'The DevNet 2026 conference, "Rebalancing Worlds, Remaking Practice," at Te Herenga Waka Victoria University of Wellington, 2 to 4 December. Paper 1, the systematic review, was presented in person on 4 December as the first paper in session 7F, The shifting geopolitics of development.',
-      href:'devnet-2026-presentation-3-december-2026.html', linkText:'The presentation, with its script'},
+      href:'devnet-2026-presentation-4-december-2026.html', linkText:'The presentation'},
     {track:'fieldprep', title:'Jamaica ethics resubmitted', start:'2026-11-09', point:true,
       desc:'The revised Jamaica application went back to the Mona Campus Research Ethics Committee on 9 November, answering all sixty one comments in the application and in a cover letter signed by Professor Moncada.'},
     {track:'fieldprep', title:'Malta ethics approved', start:'2026-11-23', point:true,

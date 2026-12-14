@@ -1334,7 +1334,7 @@
 </main>
 </div>
 
-<script src="data/events.js?v=202612151230"></script>
+<script src="data/events.js?v=202612151245"></script>
 <script src="data/log.js?v=202612151230"></script>
 <script src="data/papers.js?v=202611111530"></script>
 <script src="data/ports.js?v=202612081445"></script>
@@ -1382,7 +1382,9 @@ window.__initBoard = function(){
   var laneEls = {};
   var trackPx = Math.max(track.offsetWidth || 0, 1180);
   var pxDay = trackPx / (span / DAY);
-  function labelDays(e){ return Math.ceil(Math.max(54, e.title.length * 7 + 24) / pxDay); }
+  // short events get a readable but modest bar: never more than 140px, so a one-day event does not look a month long
+  function barPx(e){ var lab = e.short || e.title; return Math.min(140, Math.max(54, lab.length * 6.4 + 22)); }
+  function labelDays(e){ return Math.ceil(barPx(e) / pxDay); }
   order.forEach(function(key){
     var evs = EVENTS.filter(function(e){ return e.track === key; });
     var rows = []; // each row holds the latest end date used
@@ -1421,10 +1423,10 @@ window.__initBoard = function(){
         var b = document.createElement('div'); b.className = 'tl-bar';
         b.style.left = pct(e.start) + '%';
         b.style.width = (pct(e.end) - pct(e.start)) + '%';
-        b.style.minWidth = Math.max(54, e.title.length * 7 + 24) + 'px';
+        b.style.minWidth = barPx(e) + 'px';
         b.style.top = topY + 'px';
         b.style.background = TRACKS[key].colour;
-        b.textContent = e.title; b.title = e.title;
+        b.textContent = e.short || e.title; b.title = e.title;
         b.addEventListener('click', function(){ select(e, b); });
         e._el = b; lane.appendChild(b);
       }
